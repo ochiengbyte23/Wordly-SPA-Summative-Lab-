@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordly</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app-container">
+        <header>
+            <h1>Welcome to Wordly</h1>
+            <p>Your daily dose of words and vocabulary building.</p>
+        </header>
+
+        <section class="search-box">
+            <form id="word-search-form">
+                <input type="text" id="word-input" placeholder="Enter a word..." required />
+                <button type="submit" id="search-btn">Search</button>
+            </form>
+        </section>
+
+        <section class="word-details" id="word-details">
+            <div class="word-header">
+                <div id="display-word">
+                    <h2 id="word-title">Word</h2>
+                    <p id="word-phonetics">/pronunciation/</p>
+                </div>
+                <button id="audio-btn" class="icon-btn"></button>
+                <button id="favorite-btn" class="icon-btn"></button>
+            </div>
+
+            <div id="meanings-container"></div>
+            <div id="source-container"></div>
+        </section>
+
+        <div id="message-container"></div>
+    </main>
+</body>
+
+</html>
