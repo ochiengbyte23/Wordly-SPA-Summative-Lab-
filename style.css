@@ -68,10 +68,11 @@ header p {
     background-color: #0056b3;
 }
 
-/*.hidden {
+.hidden {
     display: none;
-}*/
-#word-details {
+}
+
+* #word-details {
     margin-top: 20px;
     border-top: 1px solid #dddddd;
     padding-top: 20px;
@@ -112,6 +113,7 @@ header p {
 }
 
 #meanings-container {
+    display: none;
     margin-top: 15px;
 }
 
